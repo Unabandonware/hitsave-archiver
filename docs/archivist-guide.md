@@ -53,7 +53,7 @@ shared drive; on Wasabi they're folders in the `hitsave-incoming` bucket.
 |---|---|---|---|
 | `redump` | Disc dumps made for [Redump](https://redump.info) | The Redump sidecar, `!submissionInfo.txt` | The title in the sidecar |
 | `no-intro` | Cartridge dumps made for No-Intro, including Nintendo Switch carts | The No-Intro sidecar, `dumpinfo.txt`, or for a Switch cart the `Submission.xml` from the dumping tool | The game name in `dumpinfo.txt`; for a Switch cart, the folder name |
-| `others` | Anything without a sidecar | Nothing extra | The folder name |
+| `others` | Anything without a sidecar (aka anything that isn't a cartridge or disc dump) | Nothing extra | The folder name |
 
 The archive can't verify files in `others`, because there's no sidecar to check them against. It
 still scans them for viruses, records a checksum for every file, and rechecks the
